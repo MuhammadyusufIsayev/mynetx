@@ -3189,3 +3189,20 @@ iframe {
     }
 
 }
+
+/* Final desktop nav background override */
+@media (min-width: 601px) {
+  body header.header .nav {
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+  }
+  body header.header .nav > a,
+  body header.header .nav > a:visited {
+    background: transparent !important;
+    background-color: transparent !important;
+  }
+}
