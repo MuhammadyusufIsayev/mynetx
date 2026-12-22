@@ -1516,9 +1516,9 @@ button {
 .contact-logo {
     width: min(240px, 70%);
     max-height: 120px;
-    padding: 8px;
-    border-radius: 12px;
-    background: #fff;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+    background: transparent;
 }
 
 
