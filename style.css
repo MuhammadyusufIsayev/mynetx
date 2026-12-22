@@ -3244,3 +3244,28 @@ iframe {
   background: #f1f7ff !important;
   border-color: rgba(47,140,255,.45) !important;
 }
+
+/* High contrast typography for contact cards */
+#contact .contact-links .contact-link small {
+  color: #334155 !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1.1px !important;
+}
+#contact .contact-links .contact-link strong {
+  color: #111827 !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  line-height: 1.45 !important;
+}
+#contact .contact-links .contact-link {
+  min-height: 86px !important;
+  padding: 16px 18px !important;
+  gap: 16px !important;
+  background-color: #fff !important;
+  opacity: 1 !important;
+  filter: none !important;
+}
+#contact .contact-links .contact-link:hover {
+  background-color: #edf5ff !important;
+}
