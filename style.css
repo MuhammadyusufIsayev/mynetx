@@ -1,18 +1,47 @@
 :root {
-    --bg: #05080d;
-    --bg-light: #080d14;
-    --card: #0b111a;
+    --bg: #f7f9fc;
+    --bg-light: #eef3f9;
+    --card: #ffffff;
 
-    --text: #f5f7fa;
-    --muted: #8a97a8;
+    --text: #172235;
+    --muted: #58677b;
 
     --blue: #2f8cff;
     --blue-light: #67adff;
 
-    --border: rgba(255,255,255,0.08);
+    --border: rgba(23,34,53,0.12);
 
     --container: 1180px;
     --radius: 20px;
+}
+
+/* Light theme surfaces */
+.header.scrolled { background: rgba(247,249,252,.94); }
+.nav a { color: #536176; }
+.nav a:hover { color: var(--blue); }
+.lang-btn { color: #58677b; }
+.menu-btn span { background: var(--text); }
+.service-card, .project-card, .client-logo, .tech-item,
+.why-item, .contact-link, .stat-card { color: var(--text); }
+.service-card, .project-card, .client-logo, .tech-item,
+.why-item, .contact-link { background-color: #fff; border-color: var(--border); }
+.section { background-color: var(--bg); }
+.section:nth-of-type(even) { background-color: var(--bg-light); }
+.instagram-video-card { background: #fff; }
+
+@media (max-width: 850px) {
+    .nav { background: rgba(255,255,255,.98) !important; }
+    .nav-container { flex-direction: row !important; height: 68px !important; min-height: 68px !important; padding: 0 !important; text-align: left !important; border: 0 !important; overflow: visible !important; }
+    .nav-right { flex-direction: row !important; }
+    .hero { min-height: auto; }
+    .hero-container { grid-template-columns: minmax(0,1fr) !important; gap: 38px; padding-top: 112px; padding-bottom: 56px; }
+    .hero h1 { font-size: clamp(2.2rem, 9vw, 3.5rem); line-height: 1.08; }
+    .hero-trust { flex-wrap: wrap; gap: 12px; }
+    .trust-line { display: none; }
+    .section { padding-block: 64px; }
+    .services-grid, .projects-grid, .why-grid, .instagram-video-grid { grid-template-columns: minmax(0,1fr) !important; }
+    .about-grid, .tech-content, .contact-grid { grid-template-columns: minmax(0,1fr) !important; gap: 32px; }
+    .instagram-video { width: 100%; }
 }
 
 * {
