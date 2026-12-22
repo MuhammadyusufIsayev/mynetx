@@ -1496,6 +1496,22 @@ button {
     margin-bottom: 28px;
 }
 
+/* Keep the supplied logo visible in every pointer state. */
+.brand-logo, .footer-logo {
+    opacity: 1 !important;
+    visibility: visible !important;
+    filter: none !important;
+    mix-blend-mode: multiply;
+    transition: none !important;
+}
+.brand:hover .brand-logo,
+.brand:focus-visible .brand-logo,
+.footer-brand a:hover .footer-logo {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+}
+
 .contact-card h3 {
     margin-bottom: 8px;
 
