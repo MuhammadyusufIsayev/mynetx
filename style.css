@@ -3231,3 +3231,16 @@ iframe {
   .about-box { height: 260px; border-radius: 20px; }
   .about-logo-image { width: min(82%, 250px) !important; }
 }
+
+/* Readable contact details on light cards */
+.contact-link,
+.contact-link:visited {
+  background: #fff !important;
+  color: #172235 !important;
+}
+.contact-link small { color: #526174 !important; }
+.contact-link strong { color: #172235 !important; font-size: 13px !important; }
+.contact-link:hover {
+  background: #f1f7ff !important;
+  border-color: rgba(47,140,255,.45) !important;
+}
