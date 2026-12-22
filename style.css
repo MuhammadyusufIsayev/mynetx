@@ -1499,7 +1499,7 @@ button {
 .contact-card h3 {
     margin-bottom: 8px;
 
-    font-size: 28px;
+    font-size: clamp(28px, 3vw, 38px);
 
     letter-spacing: -1px;
 }
@@ -1509,7 +1509,16 @@ button {
 
     color: #687587;
 
-    font-size: 11px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.contact-logo {
+    width: min(240px, 70%);
+    max-height: 120px;
+    padding: 8px;
+    border-radius: 12px;
+    background: #fff;
 }
 
 
