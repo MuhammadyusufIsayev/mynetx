@@ -71,6 +71,19 @@ body, main, section, footer, .section, .hero, .services, .about,
     .instagram-video { width: 100%; }
 }
 
+@media (min-width: 601px) {
+    header.header .nav {
+        background: transparent !important;
+        border: 0 !important;
+        box-shadow: none !important;
+        backdrop-filter: none !important;
+    }
+    header.header .nav > a,
+    header.header .nav > a:visited {
+        background: transparent !important;
+    }
+}
+
 /* Compact phones: always use the hamburger and a vertical dropdown. */
 @media (max-width: 600px) {
     header.header .menu-btn { display: flex !important; }
