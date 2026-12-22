@@ -29,6 +29,33 @@
 .section:nth-of-type(even) { background-color: var(--bg-light); }
 .instagram-video-card { background: #fff; }
 
+/* Keep every page section and content card on the light palette. */
+body, main, section, footer, .section, .hero, .services, .about,
+.projects, .clients, .technology, .why, .contact, .instagram-videos {
+    background-color: #f7f9fc !important;
+    color: #172235;
+}
+.service-card, .project-card, .client-logo, .tech-item, .why-card,
+.why-item, .contact-card, .contact-link, .stat-card, .camera-card,
+.instagram-video-card, .about-visual, .tech-panel {
+    background-color: #fff !important;
+    color: #172235;
+    border-color: rgba(23,34,53,.12);
+}
+.section-heading p, .service-card p, .project-card p,
+.why-item p, .contact-card p, .about-content p { color: #58677b; }
+.header.scrolled, .nav {
+    background-color: rgba(255,255,255,.97) !important;
+}
+.nav a { color: #536176; }
+.lang-btn { color: #58677b; }
+.camera-view { background-color: #e8eef5; }
+.camera-overlay { background: linear-gradient(180deg,rgba(15,30,48,.08),rgba(15,30,48,.38)); }
+.camera-info, .camera-location, .camera-bottom { color: #fff; }
+.footer { background-color: #eef3f9 !important; color: #172235; }
+.hero-grid { opacity: .3; }
+.scan-line { opacity: .2; }
+
 @media (max-width: 850px) {
     .nav { background: rgba(255,255,255,.98) !important; }
     .nav-container { flex-direction: row !important; height: 68px !important; min-height: 68px !important; padding: 0 !important; text-align: left !important; border: 0 !important; overflow: visible !important; }
