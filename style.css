@@ -3325,3 +3325,6 @@ iframe {
   }
 }
 
+
+.camera-image-link { position: absolute; inset: 0; z-index: 3; display: block; border-radius: inherit; }
+
