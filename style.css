@@ -3282,13 +3282,3 @@ iframe {
     backdrop-filter: blur(14px);
   }
 }
-
-/* Keep the mobile hamburger visible on the light header. */
-@media (max-width: 850px) {
-  body header.header .menu-btn span {
-    background: #172235 !important;
-  }
-  body header.header .menu-btn {
-    border-color: rgba(23, 34, 53, .28) !important;
-  }
-}
