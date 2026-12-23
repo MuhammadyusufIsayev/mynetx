@@ -594,9 +594,9 @@ button {
     object-fit: cover;
 
     filter:
-        brightness(.65)
-        contrast(1.1)
-        saturate(.85);
+        brightness(.9)
+        contrast(1.04)
+        saturate(.96);
 }
 
 .camera-overlay {
@@ -605,8 +605,8 @@ button {
 
     background:
         linear-gradient(
-            rgba(8,25,43,.22),
-            rgba(0,0,0,.55)
+            rgba(8,25,43,.08),
+            rgba(0,0,0,.24)
         );
 }
 
@@ -1196,7 +1196,7 @@ button {
     border: 1px solid rgba(255,255,255,.12);
     border-radius: 5px;
 
-    background: rgba(0,0,0,.55);
+    background: rgba(0,0,0,.24);
 
     color: #a5d1ff;
 
@@ -2661,7 +2661,7 @@ iframe {
     border: 1px solid rgba(255,255,255,.12);
     border-radius: 999px;
 
-    background: rgba(0,0,0,.55);
+    background: rgba(0,0,0,.24);
 
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
