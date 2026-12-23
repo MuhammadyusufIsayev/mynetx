@@ -57,7 +57,7 @@ body, main, section, footer, .section, .hero, .services, .about,
 .scan-line { opacity: .2; }
 
 @media (max-width: 850px) {
-    .nav { background: rgba(239,245,252,.98) !important; }
+    .nav { background: rgba(255,255,255,.98) !important; }
     .nav-container { flex-direction: row !important; height: 68px !important; min-height: 68px !important; padding: 0 !important; text-align: left !important; border: 0 !important; overflow: visible !important; }
     .nav-right { flex-direction: row !important; }
     .hero { min-height: auto; }
