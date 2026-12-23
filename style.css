@@ -3269,3 +3269,16 @@ iframe {
 #contact .contact-links .contact-link:hover {
   background-color: #edf5ff !important;
 }
+
+@media (max-width: 600px) {
+  body header.header .nav,
+  body header.header .nav.open {
+    background: rgba(228, 238, 250, .98) !important;
+    background-color: rgba(228, 238, 250, .98) !important;
+    background-image: none !important;
+    border: 1px solid rgba(47, 140, 255, .18) !important;
+    border-radius: 14px !important;
+    box-shadow: 0 14px 34px rgba(28, 52, 82, .16) !important;
+    backdrop-filter: blur(14px);
+  }
+}
