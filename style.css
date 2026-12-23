@@ -3299,3 +3299,29 @@ iframe {
   }
 }
 
+
+@media (max-width: 850px) {
+  body header.header .nav-right .menu-btn {
+    width: 42px !important;
+    min-width: 42px !important;
+    height: 42px !important;
+    flex: 0 0 42px !important;
+    padding: 0 !important;
+    border: 1px solid rgba(23, 34, 53, .28) !important;
+    border-radius: 12px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+  }
+  body header.header .nav-right .menu-btn span {
+    display: block !important;
+    width: 18px !important;
+    height: 2px !important;
+    margin: 0 !important;
+    border-radius: 2px !important;
+    background: #172235 !important;
+  }
+}
+
