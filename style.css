@@ -3292,3 +3292,10 @@ iframe {
     border-color: rgba(23, 34, 53, .28) !important;
   }
 }
+
+@media (max-width: 850px) {
+  body header.header .menu-btn {
+    border-radius: 12px !important;
+  }
+}
+
